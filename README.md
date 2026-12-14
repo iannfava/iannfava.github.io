@@ -1,2 +1,2 @@
-# Ian Fava - Dados / Analytics Engineer
-Acesse meu portfolio em: https://iannfava.github.io
+# Ian Fava - Data / Analytics Engineer
+portfolio: https://iannfava.github.io
