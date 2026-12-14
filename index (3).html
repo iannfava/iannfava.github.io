@@ -1,0 +1,302 @@
+<!DOCTYPE html><html class="dark" lang="en" style="scroll-behavior: smooth;"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Ian Fava | Analytics Engineer Portfolio</title><meta content="Reliable pipelines, data modeling and data ready for strategic decisions." name="description">
+<meta content="Ian Fava | Analytics Engineer Portfolio" property="og:title">
+<meta content="Reliable pipelines, data modeling and data ready for strategic decisions." property="og:description">
+<meta content="website" property="og:type">
+<meta content="https://iannfava.github.io/assets/capa.png" property="og:image">
+<meta content="https://iannfava.github.io/" property="og:url">
+<meta content="en_US" property="og:locale">
+<meta content="https://iannfava.github.io/assets/capa.png" name="twitter:image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23121412%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27%23a1d494%27/%3E%3C/svg%3E">
+
+<meta content="summary_large_image" name="twitter:card">
+<meta content="Ian Fava | Analytics Engineer Portfolio" name="twitter:title">
+<meta content="Reliable pipelines, data modeling and data ready for strategic decisions." name="twitter:description">
+<link rel="alternate" hreflang="pt-BR" href="https://iannfava.github.io/index-pt.html">
+<link rel="alternate" hreflang="en" href="https://iannfava.github.io/">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=JetBrains+Mono:wght@100..800&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Breathing dot animation */
+        @keyframes breathe {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(0.8); }
+        }
+        .animate-breathe {
+            animation: breathe 2s ease-in-out infinite;
+        }
+    </style>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-dim": "#121412",
+                "on-primary-container": "#9dd090",
+                "surface": "#121412",
+                "on-surface-variant": "#c2c9bb",
+                "on-tertiary-fixed-variant": "#005227",
+                "secondary": "#aed0a3",
+                "on-error-container": "#ffdad6",
+                "error": "#ffb4ab",
+                "tertiary-container": "#005d2d",
+                "surface-variant": "#333533",
+                "tertiary": "#66dd8b",
+                "surface-bright": "#383a37",
+                "outline": "#8c9387",
+                "tertiary-fixed-dim": "#66dd8b",
+                "on-surface": "#e2e3df",
+                "error-container": "#93000a",
+                "on-tertiary": "#003919",
+                "on-secondary-container": "#a0c296",
+                "on-tertiary-fixed": "#00210c",
+                "secondary-container": "#33502e",
+                "secondary-fixed": "#c9ecbe",
+                "surface-container-highest": "#333533",
+                "surface-container": "#1e201e",
+                "on-secondary-fixed-variant": "#314e2c",
+                "on-primary-fixed": "#002201",
+                "on-secondary-fixed": "#052105",
+                "surface-container-lowest": "#0d0f0d",
+                "on-primary-fixed-variant": "#23501e",
+                "on-tertiary-container": "#62da87",
+                "surface-container-high": "#292a28",
+                "inverse-surface": "#e2e3df",
+                "inverse-on-surface": "#2f312e",
+                "on-primary": "#0a3909",
+                "outline-variant": "#42493e",
+                "on-secondary": "#1b3717",
+                "on-background": "#e2e3df",
+                "primary-fixed-dim": "#a1d494",
+                "tertiary-fixed": "#83fba5",
+                "primary": "#a1d494",
+                "surface-tint": "#a1d494",
+                "secondary-fixed-dim": "#aed0a3",
+                "background": "#121412",
+                "primary-container": "#2d5a27",
+                "inverse-primary": "#3b6934",
+                "primary-fixed": "#bcf0ae",
+                "on-error": "#690005",
+                "surface-container-low": "#1a1c1a"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "stack-md": "16px",
+                "margin-mobile": "16px",
+                "unit": "4px",
+                "gutter": "24px",
+                "margin-desktop": "48px",
+                "stack-sm": "8px",
+                "stack-lg": "32px",
+                "container-max-width": "1200px",
+                "section-gap-desktop": "120px",
+                "section-gap-mobile": "64px"
+        },
+        "fontFamily": {
+                "label-sm": [
+                        "JetBrains Mono"
+                ],
+                "label-md": [
+                        "JetBrains Mono"
+                ],
+                "headline-lg": [
+                        "Geist"
+                ],
+                "body-md": [
+                        "Geist"
+                ],
+                "body-lg": [
+                        "Geist"
+                ],
+                "headline-lg-mobile": [
+                        "Geist"
+                ],
+                "headline-sm": [
+                        "Geist"
+                ],
+                "headline-md": [
+                        "Geist"
+                ]
+        },
+        "fontSize": {
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.03em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "label-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-lg": [
+                        "40px",
+                        {
+                                "lineHeight": "48px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "28px",
+                        {
+                                "lineHeight": "36px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-sm": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-md": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col font-body-md">
+<!-- TopAppBar (JSON Component) -->
+<header class="bg-background/80 dark:bg-background/80 backdrop-blur-xl sticky top-0 w-full z-50 border-b border-outline-variant/30 shadow-[0_0_20px_rgba(161,212,148,0.15)] flex justify-between items-center px-gutter py-4"><div class="max-w-container-max-width mx-auto w-full flex items-center justify-between"><a href="#home" class="flex items-center gap-2.5 group"><div class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse shadow-[0_0_8px_#a1d494]"></div><span class="font-label-md tracking-tight font-medium text-on-surface group-hover:text-primary transition-colors text-sm md:text-base">Analytics Engineer <span class="text-primary font-semibold">Portfolio</span></span></a><div class="flex items-center gap-4 text-xs font-label-md text-on-surface-variant"><span class="inline-flex items-center gap-0.5 p-0.5 rounded-full border border-outline-variant/30 text-[11px]"><a href="index-pt.html" hreflang="pt-BR" class="px-2 py-0.5 rounded-full transition-colors text-on-surface-variant hover:text-primary">PT</a><a href="index.html" hreflang="en" class="px-2 py-0.5 rounded-full transition-colors bg-primary text-on-primary font-semibold">EN</a></span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-highest border border-outline-variant/20 text-[11px]"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Available for work</span></div></div></header>
+<main class="flex-grow pb-24 md:pb-0">
+<!-- Hero Section -->
+<section class="max-w-container-max-width mx-auto px-gutter py-section-gap-mobile md:py-section-gap-desktop flex flex-col items-center text-center gap-8 mt-8 md:mt-16" id="home">
+<div class="relative rounded-2xl border-2 border-outline-variant/30 overflow-hidden shadow-[0_0_30px_rgba(161,212,148,0.15)] flex-shrink-0 w-52 h-64 md:w-60 md:h-72"><img class="w-full h-full object-cover" style="object-position: center 20%;" alt="Profile photo of Ian Fava" src="assets/capa.png"></div>
+<div class="max-w-3xl">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-6">Ian Fava - <span class="text-primary">Analytics Engineer</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Reliable pipelines, data modeling and data ready for strategic decisions.</p>
+</div>
+</section>
+<!-- Projects Section (Bento/Grid) -->
+<section class="max-w-container-max-width mx-auto px-gutter py-section-gap-mobile" id="projetos">
+<div class="flex items-center gap-4 mb-12">
+<div class="h-px bg-outline-variant flex-grow opacity-50"></div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Featured Projects</h2>
+<div class="h-px bg-outline-variant flex-grow opacity-50"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6"><!-- Project Card 1: data-warehouse-airflow-dbt -->
+<a class="group flex flex-col bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden hover:border-primary/50 transition-colors shadow-lg hover:shadow-[0_0_30px_rgba(161,212,148,0.05)] cursor-pointer block" href="https://github.com/iannfava/data-warehouse-airflow-dbt" rel="noopener noreferrer" target="_blank"><div class="h-48 md:h-64 w-full relative overflow-hidden bg-surface-container"><img alt="data-warehouse-airflow-dbt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="assets/data-warehouse-airflow-dbt.png" loading="lazy" decoding="async"></div><div class="p-6 flex flex-col flex-grow"><div class="flex items-center justify-between gap-2 mb-2"><span class="font-body-lg text-body-lg font-bold text-on-surface group-hover:text-primary transition-colors flex items-center gap-1.5">data-warehouse-airflow-dbt<span class="material-symbols-outlined text-xs opacity-50">open_in_new</span></span><span class="text-[10px] font-label-md px-2 py-0.5 rounded-full border border-outline-variant/30 text-on-surface-variant">Public</span></div><p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">US flight delays Data Warehouse: ingestion, dimensional modeling and daily orchestration with dbt, Airflow, PostgreSQL and Docker, with CI on GitHub Actions.</p><div class="flex flex-wrap gap-2 mt-auto items-center"><span class="flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs"><span class="w-2 h-2 rounded-full bg-sky-400"></span> Python</span><span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs">Airflow</span><span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs">dbt</span><span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs">Docker</span></div></div></a>
+<!-- Project Card 2: azure-iot-data-pipeline -->
+<a class="group flex flex-col bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden hover:border-primary/50 transition-colors shadow-lg hover:shadow-[0_0_30px_rgba(161,212,148,0.05)] cursor-pointer block" href="https://github.com/iannfava/azure-iot-data-pipeline" rel="noopener noreferrer" target="_blank"><div class="h-48 md:h-64 w-full relative overflow-hidden bg-surface-container"><img alt="Azure IoT data pipeline" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="assets/azure-iot-data-pipeline.png"></div><div class="p-6 flex flex-col flex-grow"><div class="flex items-center justify-between gap-2 mb-2"><span class="font-body-lg text-body-lg font-bold text-on-surface group-hover:text-primary transition-colors flex items-center gap-1.5">azure-iot-data-pipeline<span class="material-symbols-outlined text-xs opacity-50">open_in_new</span></span><span class="text-[10px] font-label-md px-2 py-0.5 rounded-full border border-outline-variant/30 text-on-surface-variant">Public</span></div><p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Azure data pipeline simulating a smart factory, using a medallion architecture (Data Factory, Synapse with Spark Pools/PySpark, IoT Hub, Functions) covering batch ingestion and real-time telemetry.</p><div class="flex flex-wrap gap-2 mt-auto items-center"><span class="flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs"><span class="w-2 h-2 rounded-full bg-orange-500"></span> Jupyter Notebook</span><span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs">Azure</span><span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs">IoT</span></div></div></a>
+<!-- Project Card 3: strategic-dashboard-streamlit -->
+<a class="group flex flex-col bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden hover:border-primary/50 transition-colors shadow-lg hover:shadow-[0_0_30px_rgba(161,212,148,0.05)] cursor-pointer block" href="https://github.com/iannfava/strategic-dashboard-streamlit" rel="noopener noreferrer" target="_blank"><div class="h-48 md:h-64 w-full relative overflow-hidden bg-surface-container"><img alt="strategic-dashboard-streamlit mockup" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="assets/strategic-dashboard-streamlit.png"></div><div class="p-6 flex flex-col flex-grow"><div class="flex items-center justify-between gap-2 mb-2"><span class="font-body-lg text-body-lg font-bold text-on-surface group-hover:text-primary transition-colors flex items-center gap-1.5">strategic-dashboard-streamlit<span class="material-symbols-outlined text-xs opacity-50">open_in_new</span></span><span class="text-[10px] font-label-md px-2 py-0.5 rounded-full border border-outline-variant/30 text-on-surface-variant">Public</span></div><p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Interactive Python and Streamlit dashboard for strategic reading of business metrics, with cleaned data and visualizations built to support decision-making.</p><div class="flex flex-wrap gap-2 mt-auto items-center"><span class="flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs"><span class="w-2 h-2 rounded-full bg-sky-400"></span> Python</span><span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs">Streamlit</span></div></div></a>
+<!-- Project Card 4: powerbi-ecommerce-dashboard -->
+<a class="group flex flex-col bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden hover:border-primary/50 transition-colors shadow-lg hover:shadow-[0_0_30px_rgba(161,212,148,0.05)] cursor-pointer block" href="https://github.com/iannfava/powerbi-ecommerce-dashboard" rel="noopener noreferrer" target="_blank"><div class="h-48 md:h-64 w-full relative overflow-hidden bg-surface-container"><img alt="Power BI - Payment analysis" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="assets/powerbi-ecommerce-dashboard.png"></div><div class="p-6 flex flex-col flex-grow"><div class="flex items-center justify-between gap-2 mb-2"><span class="font-body-lg text-body-lg font-bold text-on-surface group-hover:text-primary transition-colors flex items-center gap-1.5">powerbi-ecommerce-dashboard<span class="material-symbols-outlined text-xs opacity-50">open_in_new</span></span><span class="text-[10px] font-label-md px-2 py-0.5 rounded-full border border-outline-variant/30 text-on-surface-variant">Public</span></div><p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Business Intelligence dashboard built in Power BI with Olist data (Brazilian e-commerce). It presents six business views, including targets, clustering, Pareto analysis and cohort analysis, simulating an analytics deliverable for executives.</p><div class="flex flex-wrap gap-2 mt-auto items-center"><span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs">Power BI</span><span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs">DAX</span></div></div></a>
+<!-- Project Card 5: ml-deployment-comparison -->
+<a class="md:col-span-2 md:justify-self-center md:w-[calc(50%_-_0.75rem)] group flex flex-col bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden hover:border-primary/50 transition-colors shadow-lg hover:shadow-[0_0_30px_rgba(161,212,148,0.05)] cursor-pointer block" href="https://github.com/iannfava/ml-deployment-comparison" rel="noopener noreferrer" target="_blank"><div class="h-48 md:h-64 w-full relative overflow-hidden bg-surface-container"><img alt="ml-deployment-comparison diagram" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="assets/ml-deployment-comparison.png"></div><div class="p-6 flex flex-col flex-grow"><div class="flex items-center justify-between gap-2 mb-2"><span class="font-body-lg text-body-lg font-bold text-on-surface group-hover:text-primary transition-colors flex items-center gap-1.5">ml-deployment-comparison<span class="material-symbols-outlined text-xs opacity-50">open_in_new</span></span><span class="text-[10px] font-label-md px-2 py-0.5 rounded-full border border-outline-variant/30 text-on-surface-variant">Public</span></div><p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">LightGBM ML model deployed in two ways: a scheduled batch job on Databricks reading from and writing to PostgreSQL, and a FastAPI API with a Streamlit interface in Docker on Render.</p><div class="flex flex-wrap gap-2 mt-auto items-center"><span class="flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs"><span class="w-2 h-2 rounded-full bg-orange-500"></span> Jupyter Notebook</span><span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs">Python</span><span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary-fixed-dim font-label-md text-xs">Machine Learning</span></div></div></a></div>
+</section>
+<!-- Skills Section -->
+<section class="bg-surface-container-lowest py-16 px-gutter border-y border-outline-variant/10" id="stacks">
+<div class="max-w-container-max-width mx-auto text-center">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-8">Tools &amp; Technologies</h2>
+<div class="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto">
+<div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default">
+<span class="material-symbols-outlined text-primary">data_object</span>
+<span class="font-label-md text-on-surface">Python</span>
+</div>
+<div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default">
+<span class="material-symbols-outlined text-primary">database</span>
+<span class="font-label-md text-on-surface">SQL</span>
+</div>
+<div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default">
+<span class="material-symbols-outlined text-primary">bar_chart</span>
+<span class="font-label-md text-on-surface">Power BI</span>
+</div>
+
+<div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default">
+<span class="material-symbols-outlined text-primary">table_chart</span>
+<span class="font-label-md text-on-surface">Excel</span>
+</div>
+<div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default"><span class="material-symbols-outlined text-primary">air</span><span class="font-label-md text-on-surface">Airflow</span></div><div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default"><span class="material-symbols-outlined text-primary">bolt</span><span class="font-label-md text-on-surface">Spark</span></div><div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default"><span class="material-symbols-outlined text-primary">terminal</span><span class="font-label-md text-on-surface">dbt</span></div><div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default"><span class="material-symbols-outlined text-primary">cloud</span><span class="font-label-md text-on-surface">Azure</span></div><div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default"><span class="material-symbols-outlined text-primary">dock</span><span class="font-label-md text-on-surface">Docker</span></div><div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default"><svg class="w-5 h-5 text-primary fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M1.44 0v7.575l6.561 3.79V3.79L1.44 0zm7.999 4.62v7.574l6.563 3.79V8.41L9.439 4.62zm0 8.847v7.575l6.563-3.79V9.676l-6.563 3.79zm7.997-4.227v7.575L22 13.024V5.45l-6.564 3.79z"></path></svg><span class="font-label-md text-on-surface">Terraform</span></div><div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default"><span class="material-symbols-outlined text-primary">commit</span><span class="font-label-md text-on-surface">Git</span></div><div class="px-6 py-3 bg-surface-container-low border border-outline-variant/20 rounded-lg flex items-center gap-2 hover:border-primary/40 transition-colors cursor-default"><span class="material-symbols-outlined text-primary">dataset</span><span class="font-label-md text-on-surface">Databricks</span></div></div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (JSON Component - Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 z-50 backdrop-blur-xl bg-[#121613]/90 border-t border-outline-variant/30 px-3 py-2 shadow-2xl"><div class="flex items-center justify-around"><a href="#home" class="flex flex-col items-center justify-center gap-1 py-1 px-3 rounded-lg text-primary transition-colors"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"></path></svg><span class="text-[11px] font-medium tracking-wide">Home</span></a><a href="#projetos" class="flex flex-col items-center justify-center gap-1 py-1 px-3 rounded-lg text-on-surface-variant hover:text-primary transition-colors"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 0 1 4.5 9.75h15A2.25 2.25 0 0 1 21.75 12v.75m-8.69-6.44-2.12-2.12a1.5 1.5 0 0 0-1.061-.44H4.5A2.25 2.25 0 0 0 2.25 6v12a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9a2.25 2.25 0 0 0-2.25-2.25h-5.379a1.5 1.5 0 0 1-1.06-.44Z"></path></svg><span class="text-[11px] font-medium tracking-wide">Projects</span></a><a href="#stacks" class="flex flex-col items-center justify-center gap-1 py-1 px-3 rounded-lg text-on-surface-variant hover:text-primary transition-colors"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"></path></svg><span class="text-[11px] font-medium tracking-wide">Stack</span></a><a href="#contato" class="flex flex-col items-center justify-center gap-1 py-1 px-3 rounded-lg text-on-surface-variant hover:text-primary transition-colors"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 0 1-2.555-.337A5.972 5.972 0 0 1 5.41 20.97a.75.75 0 0 1-.974-.94 4.09 4.09 0 0 0 .528-2.228C3.652 16.353 3 14.28 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25Z"></path></svg><span class="text-[11px] font-medium tracking-wide">Contact</span></a></div></nav>
+<!-- Footer (JSON Component) -->
+<section class="bg-surface-container-low py-16 px-gutter border-t border-outline-variant/10" id="contato">
+<div class="max-w-container-max-width mx-auto">
+<h2 class="font-headline-md text-headline-md text-on-surface text-center mb-12">Contact</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<a class="flex items-center gap-4 p-6 bg-surface-container rounded-xl border border-outline-variant/20 hover:border-primary/50 hover:shadow-[0_0_30px_rgba(161,212,148,0.05)] transition-all cursor-pointer group" href="mailto:iannfava@gmail.com"><span class="material-symbols-outlined text-primary text-3xl">mail</span><div><p class="font-label-md text-label-md text-on-surface-variant">Email</p><p class="font-body-md text-on-surface group-hover:text-primary transition-colors">iannfava@gmail.com</p></div></a>
+<a class="flex items-center gap-4 p-6 bg-surface-container rounded-xl border border-outline-variant/20 hover:border-primary/50 hover:shadow-[0_0_30px_rgba(161,212,148,0.05)] transition-all cursor-pointer group" href="https://wa.me/5517991658309" target="_blank">
+<span class="material-symbols-outlined text-primary text-3xl">call</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Phone</p>
+<p class="font-body-md text-on-surface group-hover:text-primary transition-colors">+55 17 991658309</p>
+</div>
+</a>
+<div class="flex items-center gap-4 p-6 bg-surface-container rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary text-3xl">location_on</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Location</p>
+<p class="font-body-md text-on-surface">Votuporanga, SP, Brazil</p>
+</div>
+</div>
+<a class="flex items-center gap-4 p-6 bg-surface-container rounded-xl border border-outline-variant/20 hover:border-primary/50 hover:shadow-[0_0_30px_rgba(161,212,148,0.05)] transition-all cursor-pointer group" href="https://www.linkedin.com/in/iannfava" target="_blank">
+<span class="material-symbols-outlined text-primary text-3xl">link</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">LinkedIn</p>
+<p class="font-body-md text-on-surface group-hover:text-primary transition-colors">in/iannfava</p>
+</div>
+</a>
+<a class="flex items-center gap-4 p-6 bg-surface-container rounded-xl border border-outline-variant/20 hover:border-primary/50 hover:shadow-[0_0_30px_rgba(161,212,148,0.05)] transition-all cursor-pointer group" href="https://github.com/iannfava" target="_blank">
+<span class="material-symbols-outlined text-primary text-3xl">code</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">GitHub</p>
+<p class="font-body-md text-on-surface group-hover:text-primary transition-colors">github.com/iannfava</p>
+</div>
+</a>
+</div>
+</div>
+</section>
+</body></html>
